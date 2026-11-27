@@ -1,4 +1,4 @@
-# toolfound-com
+# Toolfound
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-toolfound-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://toolfound.com/
+Toolfound is a launch platform that helps developers and product teams publish their software tools, SaaS products, and AI applications. It provides a public listing, launch date scheduling, and visibility across a curated directory of launch platforms. Users can submit tools for free, upgrade to paid promotion, and integrate with the MCP server for automated listings and status updates.
+
+**Areas:** LaunchPlatform · SaaS · DeveloperTools · Directory · Startup
+
+## Toolfound on APIs.io
+
+Everything profiled for Toolfound is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/toolfound-com/](https://apis.io/providers/toolfound-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Toolfound API](https://apis.io/apis/toolfound-com/toolfound-api/) — Public API documented at the guides page. No machine‑readable contract was found; the documentation is HTML only.
+- [Toolfound API](https://apis.io/apis/toolfound-com/toolfound-com-api/) — Toolfound API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostApiMcpRequest](https://apis.io/schemas/toolfound-com/toolfound-com-post-api-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Toolfound Com Context](https://apis.io/jsonld/toolfound-com/toolfound-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Toolfound API Rules](https://apis.io/rules/toolfound-com/toolfound-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Toolfound Domain Security](https://apis.io/security/toolfound-com/toolfound-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Toolfound Plans Pricing](https://apis.io/plans/toolfound-com/toolfound-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://toolfound.com/)
+- [Documentation](https://toolfound.com/guides)
+- [Getting started](https://toolfound.com/mcp)
+- [Pricing](https://toolfound.com/pricing)
+- [Security](https://toolfound.com/mcp/security)
+- [Terms of service](https://toolfound.com/legal/terms)
+- [Privacy policy](https://toolfound.com/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 44.0** — developing · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 42.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 60.0 |
+
+**Agent readiness 14.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/toolfound-com/](https://apis.io/providers/toolfound-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Toolfound: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/toolfound-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
